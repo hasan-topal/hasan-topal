@@ -51,6 +51,11 @@
 
 `JavaScript` `PHP` `Python` `HTML / CSS` `SQL` `Node.js` `REST APIs` `LLM integration` `Speech (STT / TTS)` `SIP telephony` `Linux servers` `Cloudflare`
 
+### ◆ Learning
+
+Computer Programming (associate degree) — Atatürk University, Open &amp; Distance Education · *in progress*<br>
+Software Flex Backend Program, 96 h — İstanbul Nişantaşı University Continuing Education Center × Acunmedya Akademi · *2026*
+
 ### ◆ Focus
 
 Hospitality technology · Retail &amp; e-commerce systems · Business automation · AI assistants
@@ -58,7 +63,7 @@ Hospitality technology · Retail &amp; e-commerce systems · Business automation
 <br>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/hasan-topal-291443196/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/hasan-topal-kavren/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="https://www.instagram.com/hasantopaal/">Instagram</a> &nbsp;·&nbsp;
   <a href="https://github.com/kavrenstudio">KAVREN Studio</a>
 </p>
