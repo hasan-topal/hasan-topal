@@ -64,6 +64,7 @@ Hospitality technology · Retail &amp; e-commerce systems · Business automation
 
 <p align="center">
   <a href="https://www.linkedin.com/in/hasan-topal-kavren/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://www.instagram.com/hasantopaal/">Instagram</a> &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/kavren.ai/">Instagram @kavren.ai</a> &nbsp;·&nbsp;
+  <a href="https://kavrenstudio.com">kavrenstudio.com</a> &nbsp;·&nbsp;
   <a href="https://github.com/kavrenstudio">KAVREN Studio</a>
 </p>
